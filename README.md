@@ -47,3 +47,12 @@ Uygulamayı başlatın:
 ```bash
 python app/app.py
 ```
+## Model Performans Karşılaştırması
+
+Projede Logistic Regression, Decision Tree ve Random Forest algoritmaları karşılaştırılmıştır. Modeller Accuracy, Precision, Recall ve F1-score metrikleri üzerinden değerlendirilmiştir.
+
+Random Forest modeli için ayrıca karar eşiği optimizasyonu uygulanmıştır.
+
+### Model Karşılaştırma Grafiği
+
+![Model Karşılaştırma Grafiği](visualizations/model_comparison.png)
